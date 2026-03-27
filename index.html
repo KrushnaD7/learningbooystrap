@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap</title>
+
+  
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+
+    <link rel="stylesheet" href="css/index.css">
+
+
+</head>
+<body>
+
+  <!-- start nav bar -->
+
+        <nav class="navbar navbar-expand-lg   navbar-dark">
+        <div class="container p-2">
+          <a class="navbar-brand" href="#">
+            <i class="icon bi bi-chevron-bar-contract"></i>
+            Bootstrap</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#services">Project</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#team">Team</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " aria-disabled="true">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+
+  <!-- end nav bar -->
+
+
+
+  <!-- start of slider -->
+
+<!-- <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+
+  <div class="carousel-inner">
+
+    <div class="bg1 carousel-item active">
+      <div class="mycaption"><h1>welcome</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. </p></div>
+      <button class="button1"><a href="#">Read More</a></button>
+    </div>
+
+    <div class="bg2 carousel-item">
+      <div class="mycaption"><h1>welcome</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. </p></div>
+      <button class="button1"><a href="#">Read More</a></button>
+    </div>
+
+    <div class="bg3 carousel-item">
+      <div class="mycaption"><h1>welcome</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. </p></div>
+      <button class="button1"><a href="#">Read More</a></button>
+    </div>
+
+    
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div> -->
+  
+
+
+  <!-- end of slider -->
+   <!-- <br>
+   <br>
+   <br>
+   <hr>
+   <br>
+   <br>
+   <br> -->
+
+  <!-- 2nd slider for practice  -->
+
+  <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="bgg1 carousel-item active">
+      <div class="row">
+      <div class="slidertext col-md-12">
+        <h1>Welcome</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sed saepe voluptatem soluta corrupti ex deserunt.</p>
+        <button type="button" class="btn btn-outline-dark">Start Now</button>
+
+      </div>
+      </div>
+      
+    </div>
+    <div class="bgg2 carousel-item">
+      <div class="slidertext">
+        <h1>Welcome</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sed saepe voluptatem soluta corrupti ex deserunt.</p>
+        <button type="button" class="btn btn-outline-dark">Dark</button>
+
+      </div>
+    </div>
+    <div class="bgg3 carousel-item">
+      <div class="slidertext">
+        <h1>Welcome</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sed saepe voluptatem soluta corrupti ex deserunt.</p>
+        <button type="button" class="btn btn-outline-dark">Start Now</button>
+
+      </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+   <!-- end of 2n slider -->
+
+
+
+
+   <!-- about start -->
+
+
+  <section id="about">
+    <div class="aboutcontaniner">
+      <div class="row">
+        <div class="col-md-12">
+          <span class="mainheading">
+            ABOUT
+          </span>
+          <span class="subheading">
+            Read More About Us
+          </span>
+        </div>
+        <div class="col-md-6">
+          <img src="photo-1697577418970-95d99b5a55cf.avif" class="img-fluid" alt="ai">
+        </div>
+
+        <div class="col-md-6 infoabout">
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Omnis, sapiente cumque magni dolores unde, veritatis fugit quisquam rerum dicta, eum sit distinctio? Ex ratione impedit iste, vitae nam, recusandae odio repudiandae beatae perspiciatis reiciendis fuga eius distinctio nihil dicta cupiditate!</p>
+          <ul>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+          
+          </ul>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non odio perferendis consequatur iusto minus dicta eveniet consequuntur nisi sed tempora.</p>
+
+          <button type="button" class="btn btn-outline-secondary">Learn More</button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+  <section id="about">
+    <div class="aboutcontaniner">
+      <div class="row">
+        <!-- <div class="col-md-12">
+          <span class="mainheading">
+            About
+          </span>
+          <span class="subheading">
+            Read More About Us
+          </span>
+        </div> -->
+        
+
+        <div class="col-md-6 infoabout">
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Omnis, sapiente cumque magni dolores unde, veritatis fugit quisquam rerum dicta, eum sit distinctio? Ex ratione impedit iste, vitae nam, recusandae odio repudiandae beatae perspiciatis reiciendis fuga eius distinctio nihil dicta cupiditate!</p>
+          <ul>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+          
+          </ul>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non odio perferendis consequatur iusto minus dicta eveniet consequuntur nisi sed tempora.</p>
+
+          <button type="button" class="btn btn-outline-secondary">Learn More</button>
+        </div>
+
+        <div class="col-md-6">
+          <img src="photo-1773332585687-85beb4da71ab.avif" class="img-fluid" alt="ai">
+        </div>
+      </div>
+
+
+     
+    </div>
+
+  </section>
+
+
+
+
+  <section id="about">
+    <div class="aboutcontaniner">
+      <div class="row">
+        
+        <div class="col-md-6">
+          <img src="photo-1773332585771-5c9c5fa642d1.avif" class="img-fluid" alt="ai">
+        </div>
+
+        <div class="col-md-6 infoabout">
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Omnis, sapiente cumque magni dolores unde, veritatis fugit quisquam rerum dicta, eum sit distinctio? Ex ratione impedit iste, vitae nam, recusandae odio repudiandae beatae perspiciatis reiciendis fuga eius distinctio nihil dicta cupiditate!</p>
+          <ul>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+            <li> <i class="bi bi-arrow-right-circle-fill"></i> Lorem ipsum dolor sit amet.</li>
+          
+          </ul>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non odio perferendis consequatur iusto minus dicta eveniet consequuntur nisi sed tempora.</p>
+
+          <button type="button" class="btn btn-outline-secondary">Learn More</button>
+        </div>
+      </div>
+
+       <!-- about card -->
+
+      <div class="row mt-5">
+        <div class="col-md-3 col-sm-6">
+          <div class="aboutcard">
+
+            <span><i class="bi bi-backpack2-fill"></i></span>
+            <span class="aboutc">840</span>
+            <h2>JOB</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p >
+
+            <a href="#">Learn More</a>
+            
+          </div>
+        </div>
+
+
+        <div class="col-md-3 col-sm-6">
+          <div class="aboutcard">
+
+            <span><i class="bi bi-box-seam-fill"></i></span>
+            <span class="aboutc">390</span>
+            <h2>YOYO</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p >
+
+            <a href="#">Learn More</a>
+            
+          </div>
+        </div>
+
+
+
+        <div class="col-md-3 col-sm-6">
+          <div class="aboutcard">
+
+            <span><i class="bi bi-bookmark-fill"></i></span>
+            <span class="aboutc">90</span>
+            <h2>MARK</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p >
+
+            <a href="#">Learn More</a>
+            
+          </div>
+        </div>
+
+
+
+        <div class="col-md-3 col-sm-6">
+          <div class="aboutcard">
+
+            <span><i class="bi bi-battery-charging"></i></span>
+            <span class="aboutc">7840</span>
+            <h2>PROJECTS</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p >
+
+            <a href="#">Learn More</a>
+            
+          </div>
+        </div>
+      </div>
+
+
+
+       <!-- end of about card -->
+    </div>
+
+  </section>
+
+
+     <!-- about end -->
+
+
+
+
+
+
+     <!-- Help -->
+
+    <div class="container-fluid">
+      <div class="row p-5 help">
+        <h1>Call For Help</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit veniam eos quam repellat a, voluptatem mollitia natus? Quidem, nulla. Amet sit inventore deleniti asperiores numquam rerum voluptates ad, aliquam sint magni aperiam! Molestiae, quas! Obcaecati veritatis officiis neque magni. Repellat in dicta ut optio quisquam iusto vitae facere quaerat repellendus consectetur, nobis molestias provident labore rem similique doloribus soluta dolor!
+        </p>
+        <p class="phone"><i class="bi bi-telephone-fill"></i> +91 7020998099</p>
+      </div>
+    </div>
+
+
+
+
+        <!-- end help  -->
+
+
+
+        <!-- servisce -->
+
+
+
+        <section id="services" class="services">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-13 mb-5">
+                <span class="mainheading">PROJECT</span>
+                <span class="subheading">Look my Projects</span>
+              </div>
+              <div class="col-md-6">
+                <div class="project">
+                  <span></span>
+                  <span><h3><i class="bi bi-kanban"></i>Project 1</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, ratione? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi exercitationem quibusdam vel eveniet unde quas culpa assumenda neque aspernatur voluptates nisi alias molestias, odit rerum quasi eum rem iure maxime.</p>
+                    <a href="#">Read More</a>
+                </span>
+                </div>
+                
+              </div>
+
+
+              <div class="col-md-6">
+                <div class="project">
+                  <span></span>
+                  <span><h3><i class="bi bi-kanban"></i>Project 2</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, ratione? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi exercitationem quibusdam vel eveniet unde quas culpa assumenda neque aspernatur voluptates nisi alias molestias, odit rerum quasi eum rem iure maxime.</p><a href="#">Read More</a></span>
+                </div>
+                
+              </div>
+
+
+              <div class="col-md-6">
+                <div class="project">
+                  <span></span>
+                  <span><h3><i class="bi bi-kanban"></i>Project 3</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, ratione? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi exercitationem quibusdam vel eveniet unde quas culpa assumenda neque aspernatur voluptates nisi alias molestias, odit rerum quasi eum rem iure maxime.</p><a href="#">Read More</a></span>
+                </div>
+                
+              </div>
+
+
+              <div class="col-md-6">
+                <div class="project">
+                  <span></span>
+                  <span><h3><i class="bi bi-kanban"></i>Project 4</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, ratione? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi exercitationem quibusdam vel eveniet unde quas culpa assumenda neque aspernatur voluptates nisi alias molestias, odit rerum quasi eum rem iure maxime.</p><a href="#">Read More</a></span>
+                </div>
+                
+              </div>
+
+
+              <div class="col-md-6">
+                <div class="project">
+                  <span></span>
+                  <span><h3><i class="bi bi-kanban"></i>Project 5</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, ratione? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi exercitationem quibusdam vel eveniet unde quas culpa assumenda neque aspernatur voluptates nisi alias molestias, odit rerum quasi eum rem iure maxime.</p><a href="#">Read More</a></span>
+                </div>
+                
+              </div>
+
+
+              <div class="col-md-6">
+                <div class="project">
+                  <span></span>
+                  <span><h3><i class="bi bi-kanban"></i>Project 6</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, ratione? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi exercitationem quibusdam vel eveniet unde quas culpa assumenda neque aspernatur voluptates nisi alias molestias, odit rerum quasi eum rem iure maxime.</p><a href="#">Read More</a></span>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- end od services -->
+
+
+         <!-- team -->
+        <section id="team" class="team">
+          <div class="container">
+            <div class="row">
+              <span class="mainheading">TEAM</span>
+                <span class="subheading">Look my Team</span>
+
+              <div class="col-md-4">
+                <div class="teamcard">
+                  <img src="image.png" >
+                  <h3>Bilota</h3>
+                  <p>Director</p>
+                  <em>bilota@gmail.com</em>
+
+                </div>
+
+                
+
+                
+              </div>
+
+
+
+
+              <div class="col-md-4">
+                <div class="teamcard">
+                  <img src="image1.png" >
+                  <h3>Bilota</h3>
+                  <p>Director</p>
+                  <em>bilota@gmail.com</em>
+
+                </div>
+
+                
+
+                
+              </div>
+
+
+
+              <div class="col-md-4">
+                <div class="teamcard">
+                  <img src="image2.png" >
+                  <h3>Bilota</h3>
+                  <p>Director</p>
+                  <em>bilota@gmail.com</em>
+
+                </div>
+
+                
+
+                
+              </div>
+
+
+
+            </div>
+          </div>
+        </section>
+
+
+       
+
+        
+
+
+
+
+
+
+         <!-- end Team -->
+
+
+
+         <!-- faq -->
+
+
+         <section id="faq" class="faq">
+
+          <div class="container">
+            <div class="row">
+              <span class="mainheading">FAQ</span>
+                <span class="subheading">get answer of crazy question</span>
+
+                <div class="col-md-4">
+                  <div class="faqimg">
+                    <img src="image3.png" alt="yoyo" class="img-fluid">
+                  </div>
+                </div>
+
+                <div class="col-md-8">
+                  <div class="faqq">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Atque dolor facere voluptatibus et eligendi, aliquam asperiores laborum obcaecati modi voluptate labore cumque consequuntur, error eveniet sed odit alias neque magni aspernatur! Architecto, saepe a totam aliquam ea esse assumenda obcaecati.</p>
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                          <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                              why student get internship ?
+                            </button>
+                          </h2>
+                          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                              <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                            </div>
+                          </div>
+                        </div>
+                        <div class="accordion-item">
+                          <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                              why to learn bootstrap in 2026?
+                            </button>
+                          </h2>
+                          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                              <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                            </div>
+                          </div>
+                        </div>
+                        <div class="accordion-item">
+                          <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                              what in mean by crazy ?
+                            </button>
+                          </h2>
+                          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                              <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                  </div>
+                </div>
+            </div>
+          </div>
+         </section>
+
+
+
+         <!-- end faq -->
+
+
+
+
+<!-- star contact -->
+
+
+         <section id="contact" class="contact">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-12">
+                <span class="mainheading">Contact</span>
+                <span class="subheading">Join Us !</span>
+
+              </div>
+
+
+              <div class="col-md-6">
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="text-center p-5">
+                      <i class="bi bi-house-door-fill"></i>
+                      <h2>Address</h2>
+                      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. .</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                  <div class="text-center p-5">
+                    <i class="bi bi-envelope-heart-fill"></i>
+                    <h2>Email</h2>
+                    <p>mjhsdfsjh@gmail.com</p>
+                  </div>
+                  </div>
+
+                  <div class="col-md-6">
+                  <div class="text-center p-5">
+                    <i class="bi bi-telephone-fill"></i>
+                    <h2>Contact</h2>
+                    <p>+91 5645374793</p>
+                  </div>
+                  </div>
+                </div>
+
+              </div>
+
+
+              <div class="col-md-6">
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="p-5 m-4">
+                      <form action="">
+
+                        <div class="form-floating mb-3">
+  <input type="email" class="form-control" id="floatingInputDisabled" placeholder="name@example.com" disabled>
+  <label for="floatingInputDisabled">Email address</label>
+</div>
+<div class="form-floating mb-3">
+  <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextareaDisabled" disabled></textarea>
+  <label for="floatingTextareaDisabled">Comments</label>
+</div>
+<div class="form-floating mb-3">
+  <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2Disabled" style="height: 100px" disabled>Disabled textarea with some text inside</textarea>
+  <label for="floatingTextarea2Disabled">Comments</label>
+</div>
+<div class="form-floating">
+  <select class="form-select" id="floatingSelectDisabled" aria-label="Floating label disabled select example" disabled>
+    <option selected>Open this select menu</option>
+    <option value="1">One</option>
+    <option value="2">Two</option>
+    <option value="3">Three</option>
+  </select>
+  <label for="floatingSelectDisabled">Works with selects</label>
+</div>
+                      </form>
+
+                    </div>
+                  </div>
+
+                </div>
+
+
+              </div>
+
+
+            </div>
+          </div>
+         </section>
+
+
+<!-- end contact  -->
+
+
+<!-- footer -->
+
+         <section id="footer" class="footer">
+
+          
+         </section>
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+</body>
+</html>
