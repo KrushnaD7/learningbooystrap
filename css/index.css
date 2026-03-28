@@ -345,4 +345,24 @@ section{
 
 .faqimg img{
   width: 100%;
+  margin-top: 5px;
+}
+
+
+
+.gallery{
+  background-color: #000000;
+}
+
+
+
+
+.photo button:hover{
+  color: #ffffff;
+}
+
+.photo button{
+  color: #ffffff;
+  
+
 }
